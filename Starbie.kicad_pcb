@@ -690,15 +690,15 @@
 			(uuid "828224b4-c44d-484d-99e3-f99d1cad9aa4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "C:/Users/annel/Downloads/switch.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -6 5)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -1205,6 +1205,17 @@
 			(uuid "5bbfa673-c67d-4548-b395-99cd0ce35b12")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/annel/Downloads/Seeed Studio XIAO-ESP32-C3.step"
+			(offset
+				(xyz 15 9 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -90)
+			)
+		)
 	)
 	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
@@ -1486,15 +1497,15 @@
 			(uuid "dc51bcec-26ec-46bf-84e4-d750a98966ce")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "C:/Users/annel/Downloads/switch.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -6 5)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -2195,6 +2206,17 @@
 			(uuid "c5b951f1-7bf0-44ee-8148-0fa29fe63472")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/annel/Downloads/0.96inchOLEDscreen/Weewooday I2C OLED 0.98” 128x64.step"
+			(offset
+				(xyz -48 -42 19.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
 	)
 	(footprint "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
