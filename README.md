@@ -1,24 +1,54 @@
 # Starbie
-making a totally not starboy
+This is one of my submissions to <a href=https://fallen.hackclub.com/>Fallen</a> by Hack Club, it was originally built for <a href=https://halflife.hackclub.com/>Half-life</a> but was transferred over.
 
-Current state: <br />
-<img width="617" height="380" alt="image" src="https://github.com/user-attachments/assets/600765c1-07a0-4264-bb6f-b08b0e864301" /> <br />
-the schematic is complete!!
-<br/><br/>
-PCB:<br/>
-<img width="677" height="590" alt="image" src="https://github.com/user-attachments/assets/2c8108e5-cecf-4629-8f9c-df3f166459f1" /><br/>
+It is a small handheld digital pet, like a Tamagotchi or Starboy, with a temperature and moisture sensor, two key switches acting as buttons, a motion sensor, and a screen to display the pet. I also cadded a case for it, which consists of a lid and body that will clip into eachother and keep the pcb in place. 
 
-PCB preview:<br/>
-<img width="757" height="224" alt="image" src="https://github.com/user-attachments/assets/ddf19084-822f-4e80-ae78-232cdea9154e" /><br/>
+I made this as I wanted to use this to learn how to use Kicad and Fusion 360 for my later projects, and it was a nice break from the confusion that has been making my keyboard, plus I think it's pretty cute!
 
-I present to you a working, properly wired rubbish pcb that has my beautiful chud star in the code
+## 3d model: 
 
-<img width="32" height="32" alt="chudStar" src="https://github.com/user-attachments/assets/bb91624d-a09b-4f8e-91e5-dfbc7ca33cd7" /> <br/>
+<img width="420" height="407" alt="image" src="https://github.com/user-attachments/assets/53320b02-d45d-4732-96fc-15b5d215268b" />
+<img width="539" height="323" alt="image" src="https://github.com/user-attachments/assets/3edfdfea-3d6a-44b7-8dee-39cad2020722" />
+<img width="572" height="521" alt="image" src="https://github.com/user-attachments/assets/4833a969-cb6a-454e-af72-a332bcc36044" />
 
+# Electronics:
 
-To assemble this I am going to solder the parts I get delivered to me together myself, then I'll flash the esp32. To do that, I will be following a guide from Seeed studio here: https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/ and it will just use the arduino code + ide I used towards the end of my project.
+## Schematic: 
 
-BOM:
+<img width="617" height="380" alt="image" src="https://github.com/user-attachments/assets/600765c1-07a0-4264-bb6f-b08b0e864301" /> 
+
+## PCB:
+
+<img width="677" height="590" alt="image" src="https://github.com/user-attachments/assets/2c8108e5-cecf-4629-8f9c-df3f166459f1" />
+
+## PCB preview:
+
+<img width="757" height="224" alt="image" src="https://github.com/user-attachments/assets/ddf19084-822f-4e80-ae78-232cdea9154e" />
+#
+
+# Cad Work
+
+## Case:
+
+<img width="586" height="494" alt="image" src="https://github.com/user-attachments/assets/d8253cd6-7a76-493f-a185-4ccda65afbde" />
+<img width="685" height="440" alt="image" src="https://github.com/user-attachments/assets/6599d31a-0d72-43a3-99c5-f82fbd936851" />
+
+## Lid
+
+<img width="496" height="449" alt="image" src="https://github.com/user-attachments/assets/74604a8a-5263-42d1-8867-3a79073f0bbe" />
+<img width="677" height="279" alt="image" src="https://github.com/user-attachments/assets/5e6352d5-7079-426e-b001-91452c63bc04" />
+<img width="539" height="517" alt="image" src="https://github.com/user-attachments/assets/c08caee4-968a-4634-9cdc-9fb2d54d2ce1" />
+
+# The most important part
+
+<img width="32" height="32" alt="chudStar" src="https://github.com/user-attachments/assets/bb91624d-a09b-4f8e-91e5-dfbc7ca33cd7" /> \
+This is my chud star that will be the pet for this project
+
+# How I will put this all together:
+
+To assemble this I am going to solder the parts I get delivered to me together myself, then I'll flash the esp32. To do that, I will be following a guide from Seeed studio here: https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/ and it will just use the arduino code + ide I used towards the end of my project. To make the case, I will 3d print it and then clip it onto the pcb.
+
+# BOM:
 
 
 | Part | What it's for | Qty | Unit | Total | Vendor |
@@ -29,8 +59,8 @@ BOM:
 | [DHT11](https://www.aliexpress.com/item/1005006296553760.html?spm=a2g0o.cart.0.0.4aad38daeHaqi1&mp=1&pdp_npi=6%40dis%21GBP%21GBP+3.06%21GBP+3.06%21%21GBP+3.06%21%21%21%402103956a17917655290597367e0fb0%2112000036654804037%21ct%21UK%21-1%21%211%210%21) | moisture and temp sensor | 1 | $4.05 | $4.05 | [aliexpress](https://www.aliexpress.com/item/1005006296553760.html?spm=a2g0o.cart.0.0.4aad38daeHaqi1&mp=1&pdp_npi=6%40dis%21GBP%21GBP+3.06%21GBP+3.06%21%21GBP+3.06%21%21%21%402103956a17917655290597367e0fb0%2112000036654804037%21ct%21UK%21-1%21%211%210%21) |
 | [MX Switches](https://www.aliexpress.com/item/1005013018072298.html?spm=a2g0o.cart.0.0.4aad38daeHaqi1&mp=1&pdp_npi=6%40dis%21GBP%21GBP+3.48%21GBP+1.71%21%21GBP+1.71%21%21%21%402103956a17917655290597367e0fb0%2112000060011087503%21ct%21UK%21-1%21%211%210%21) | the buttons switches | 1 | $2.27 | $2.27 | [aliexpress](https://www.aliexpress.com/item/1005013018072298.html?spm=a2g0o.cart.0.0.4aad38daeHaqi1&mp=1&pdp_npi=6%40dis%21GBP%21GBP+3.48%21GBP+1.71%21%21GBP+1.71%21%21%21%402103956a17917655290597367e0fb0%2112000060011087503%21ct%21UK%21-1%21%211%210%21) |
 | [Keycaps](https://www.aliexpress.com/item/1005009031620916.html?spm=a2g0o.cart.0.0.4aad38daeHaqi1&mp=1&pdp_npi=6%40dis%21GBP%21GBP+3.23%21GBP+3.23%21%21GBP+3.23%21%21%21%402103956a17917655290597367e0fb0%2112000047649050620%21ct%21UK%21-1%21%211%210%21) | keycaps for the buttons | 1 | $4.28 | $4.28 | [aliexpress](https://www.aliexpress.com/item/1005009031620916.html?spm=a2g0o.cart.0.0.4aad38daeHaqi1&mp=1&pdp_npi=6%40dis%21GBP%21GBP+3.23%21GBP+3.23%21%21GBP+3.23%21%21%21%402103956a17917655290597367e0fb0%2112000047649050620%21ct%21UK%21-1%21%211%210%21) |
-| PCB | Starbie PCB!! I will be covering this as I am not in a high enough tier to do so | 1 | $17.76 | $17.76 |  <img width="1017" height="277" alt="Screenshot 2026-10-21 120622" src="https://github.com/user-attachments/assets/0ccae88a-bbe0-4026-8f8f-611e43c9dc86" /> |
+| PCB | Starbie PCB!! | 1 | $17.76 | $17.76 |  <img width="1017" height="277" alt="Screenshot 2026-10-21 120622" src="https://github.com/user-attachments/assets/0ccae88a-bbe0-4026-8f8f-611e43c9dc86" /> |
+| Case | Case for my PCB, free thanks to my uni! | 1 | $0 | $0 | — |
 | **Parts subtotal** | — | — | — | **$27.17** | — |
 | **Tax & shipping** | — | — | — | **$3.72** | — |
-| **Total (for Hackclub) ** | — | — | — | **$30.89** | — |
-| **Total (for me) ** | — | — | — | **$17.76** | — |
+| **Total ** | — | — | — | **$48.65** | — |
