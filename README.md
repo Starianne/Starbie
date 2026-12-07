@@ -64,3 +64,11 @@ To assemble this I am going to solder the parts I get delivered to me together m
 | **Parts subtotal** | — | — | — | **$27.17** | — |
 | **Tax & shipping** | — | — | — | **$3.72** | — |
 | **Total ** | — | — | — | **$48.65** | — |
+
+# Reflections
+
+This is what I would call my first full hardware project, and I'm super happy with the work I've done so far for it! But after looking back on this, there are definitely things I wish I did differently. A huge thing would be the PCB! I've already ordered it, and I wont have time to reorder it and it be delivered in time for Fallen, but if I had more time, I would have added mounting holes to it, so that I could screw the PCB in place in the case. Another thing would be to add a battery + side supports to the inside of the case so that if I walked around with it on as a keychain, it wouldn't rattle around and I would be able to use it without connecting a cable to it. 
+
+I'd probably add some sort of silkscreen to the PCB, as I really like doing so for my previous project, the blinky board, and change the screen to one of those round waveshare ones, since my current screen is pretty small. 
+
+I realised after I ordered the PCB that my usb port is kind of far away from the edge of the board, and I know getting that plugged in with the case will be a bit of a pain, but I have tested it and my cables will be able to fit, however in future, I will add any usb ports right to the edge of the pcb.
